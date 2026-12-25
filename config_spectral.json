@@ -1,0 +1,71 @@
+{
+  "experiment_name": "code_newest_vs_code_new",
+  "random_seed": 20261213,
+  "physical": {
+    "epsilon_in": 4.0,
+    "epsilon_out": 78.54,
+    "kappa_A_inverse": 0.125,
+    "coulomb_prefactor_kJ_mol_A_e2": 1389.35457644382,
+    "sphere_radius_A": 3.5,
+    "lattice_spacing_A": 10.0,
+    "charge_radius_fraction": 0.65
+  },
+  "timing": {
+    "warmup_runs": 2,
+    "min_repeats": 5,
+    "max_repeats": 25,
+    "target_repeat_seconds": 0.08,
+    "max_batch_bytes": 380000000
+  },
+  "accuracy_check": {
+    "N": 4,
+    "p_values": [2, 4, 6, 8],
+    "Nq": 16,
+    "two_cluster_N_per_cluster": 4,
+    "two_cluster_p": 4,
+    "two_cluster_gaps_A": [1.0, 2.0, 4.0, 8.0, 15.0, 30.0, 60.0, 90.0]
+  },
+  "multipoles_scaling": {
+    "fixed_N": 8,
+    "fixed_p": 6,
+    "Nq_values": [16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384],
+    "fixed_Nq": 1024,
+    "p_values": [1, 2, 3, 4, 5, 6, 8, 10, 12, 16],
+    "code_new_max_p": 10
+  },
+  "assembly_scaling": {
+    "fixed_p": 5,
+    "N_values": [2, 4, 6, 8, 12, 16, 24, 32, 48],
+    "fixed_N": 8,
+    "p_values": [1, 2, 3, 4, 5, 6, 8, 10, 12],
+    "code_new_max_N": 24,
+    "code_new_max_p": 10
+  },
+  "case_a_new_geometry": {
+    "fixed_p": 4,
+    "N_values": [2, 4, 6, 8, 12, 16, 24, 32, 48, 64],
+    "fixed_N": 8,
+    "p_values": [1, 2, 3, 4, 5, 6, 8, 10, 12],
+    "gmres_rtol": 1e-10,
+    "gmres_maxiter": 60,
+    "code_new_full_max_N": 24,
+    "code_new_full_max_p": 8
+  },
+  "case_b_fixed_geometry": {
+    "fixed_p": 4,
+    "N_values": [2, 4, 6, 8, 12, 16, 24, 32, 48, 64],
+    "fixed_N": 8,
+    "p_values": [1, 2, 3, 4, 5, 6, 8, 10, 12],
+    "charges_per_sphere": 8,
+    "rhs_batch_sizes": [1, 64, 512, 2048]
+  },
+  "yukawa_cutoff": {
+    "p": 2,
+    "kappa_A_inverse": 0.2,
+    "sphere_radius_A": 3.5,
+    "lattice_spacing_A": 10.0,
+    "cutoff_center_distance_A": 32.0,
+    "N_values": [8, 16, 27, 64, 125, 216, 343, 512],
+    "rhs_batch_size": 256
+  }
+}

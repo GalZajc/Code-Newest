@@ -1,0 +1,80 @@
+{
+  "experiment_name": "single_sphere_spectral_fit_study",
+  "random_seed": 20260728,
+  "physical": {
+    "sphere_radius_A": 5.5,
+    "epsilon_in": 4.0,
+    "epsilon_out": 78.54,
+    "kappa_A_inverse": 0.125,
+    "coulomb_prefactor_kJ_mol_A_e2": 1389.35457644382,
+    "charge_unit": "e",
+    "length_unit": "angstrom",
+    "energy_unit": "kJ/mol"
+  },
+  "spectral": {
+    "maximum_order": 8,
+    "dtype": "float64"
+  },
+  "reference_charges": [
+    {
+      "q_e": -0.5944838833023105,
+      "position_A": [-0.36353689368810305, 4.445507481447072, -2.7390782996222995]
+    },
+    {
+      "q_e": 0.4513568525119551,
+      "position_A": [1.2702162079947117, 2.1356504644412504, 1.7859473356271005]
+    },
+    {
+      "q_e": 0.9554735294695604,
+      "position_A": [-0.2611783419699518, -3.935473768844549, -3.5993264657658814]
+    },
+    {
+      "q_e": -0.7798794005237688,
+      "position_A": [-1.0453561761531467, 0.6052650163748824, 2.630670539105741]
+    },
+    {
+      "q_e": 0.997245293903682,
+      "position_A": [-1.55961835438563, 3.6364225189632595, -0.13927502136717262]
+    },
+    {
+      "q_e": -0.9395989629719212,
+      "position_A": [3.1543192596309937, 1.2749717971958292, -0.89547430774538]
+    }
+  ],
+  "sampling": {
+    "center_distances_A": [12.0, 15.0, 20.0],
+    "orientations_per_distance": 16,
+    "validation_orientations_per_distance": 32,
+    "pmf_distances_A": [11.5, 12.0, 12.5, 13.0, 14.0, 15.0, 16.5, 18.0, 20.0, 23.0, 26.0],
+    "pmf_orientations_per_distance": 128,
+    "boltzmann_temperature_K": 298.15,
+    "boltzmann_weight_floor": 0.02
+  },
+  "optimization": {
+    "candidate_charge_counts": [1, 2, 3, 4, 5, 6],
+    "preserve_total_charge_default": true,
+    "position_radius_fraction": 0.985,
+    "adam_steps": 180,
+    "adam_learning_rate": 0.035,
+    "lbfgs_steps": 60,
+    "local_stability_adam_steps": 0,
+    "local_stability_lbfgs_steps": 120,
+    "lbfgs_history_size": 30,
+    "gradient_clip_norm": 10.0,
+    "random_restarts_per_n": 4,
+    "basin_position_sigma_fractions": [0.002, 0.01, 0.03, 0.07, 0.15],
+    "basin_charge_sigma_e": [0.002, 0.01, 0.03, 0.07, 0.15],
+    "basin_repetitions": 5,
+    "success_position_rms_A": 0.08,
+    "success_charge_rms_e": 0.03,
+    "success_relative_energy_rmse": 0.0005
+  },
+  "benchmark": {
+    "warmup_repetitions": 3,
+    "timed_repetitions": 20,
+    "charge_batches": 2048
+  },
+  "runtime": {
+    "device": "auto"
+  }
+}
